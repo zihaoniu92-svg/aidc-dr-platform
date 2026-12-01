@@ -1,0 +1,57 @@
+{
+ "a": {
+  "n_points": 165,
+  "n_550": 55,
+  "n_550_no_slot_met": 25,
+  "ratio_physical_over_headroom_no_slot_met": [
+   0.6907472377864502,
+   1.1711715218890404
+  ],
+  "corr_physical_headroom_550": 0.9112072975097296,
+  "median_physical_by_level": {
+   "w18": {
+    "R1_c15": 190.2,
+    "R1_c25": 325.0,
+    "R1_c35": 425.8
+   },
+   "w22": {
+    "R1_c15": 235.8,
+    "R1_c25": 365.4,
+    "R1_c35": 462.5
+   }
+  },
+  "physical_over_headroom_no_slot_met_min_median_max": [
+   0.6907481645379394,
+   1.045736852482614,
+   1.1711725043782741
+  ],
+  "IT_reduction_over_headroom_no_slot_met_min_median_max": [
+   0.6711942213830377,
+   1.0041202158029445,
+   1.0726225257075872
+  ],
+  "physical_over_IT_reduction_no_slot_met_min_median_max": [
+   1.027717593462577,
+   1.0393611997811512,
+   1.0988024944794255
+  ],
+  "corr_physical_headroom_no_slot_met": 0.9606473331575286,
+  "note": "The outline's '1.03-1.09 x headroom' matches physical / IT reduction (1.03-1.10) of the 25 cases, not physical / headroom (median 1.05, range 0.69-1.17)."
+ },
+ "b": {
+  "n": 305,
+  "n_by_window": {
+   "w18": 160,
+   "w22": 145
+  },
+  "slope": 0.7537600966640794,
+  "intercept_kW": -617.0325268454782,
+  "corr": 0.9783904273966529,
+  "resid_sd_kW": 32.37650873045173,
+  "IT_at_zero_headroom_kW": 818.6059856130389,
+  "slope_by_window": {
+   "w18": 0.755996100451945,
+   "w22": 0.7509705016923552
+  }
+ }
+}

@@ -1,0 +1,17 @@
+label,low,high,kind,electrical_losses,source,band_low,band_high
+"This study, incl. UPS and distribution",1.132938763229516,1.132938763229516,point,yes,model result,1.11396491665313,1.1567516190987688
+"This study, excl. UPS and distribution",1.0877,1.0877,point,no,model result,,
+"Cold plate + H2 CCHP, Shanghai [Yang 2026]",1.11,1.11,point,yes,Yang2026 PDF p.11-12 Table 6,,
+"Air–liquid hybrid 2:8, 21 cities [Ran 2026]",1.101,1.123,range,yes,"Ran2026 PDF p.1, p.14",,
+"Air–liquid hybrid 3:7, 21 cities [Ran 2026]",1.109,1.141,range,yes,"Ran2026 PDF p.1, p.14",,
+"Desiccant-assisted IEC, Hong Kong [Luo 2026]",1.171,1.171,point,yes,Luo2026 PDF p.5,,
+"Air-cooled, 3 economiser options, Seoul [Ham 2026]",1.214,1.275,range,yes,Ham2026 PDF p.8,,
+"Liquid, WSE only, Miami [Ganesh 2026]",1.12,1.12,point,no,Ganesh2026 PDF p.7,,
+"Liquid + chiller + WSE, Miami [Ganesh 2026]",1.21,1.21,point,no,Ganesh2026 PDF p.6 Table 4,,
+"Air econ. + evaporative, south Japan [Onodera 2026]",1.1,1.2,range,not stated,Onodera2026 PDF p.4,,
+"World-class hyperscale, ~2018 [Masanet 2020]",1.1,1.1,upper,not stated,Masanet2020 PDF p.2,,
+"Air-cooled bank DC, free-cooling case [Güğül 2023]",1.15,1.15,point,not stated,Gugul2023 PDF p.10 Table 12 (KB),,
+"Assumed AI-DC PUE, P5–P95 [Oviedo 2026]",1.05,1.4,range,not stated,Oviedo2026 PDF p.10,,
+"Air + rear-door HX, 4 months [Wang 2026]",1.23,1.52,range,not stated,Wang2026 PDF p.17 Table 6,,
+"Industry average, as quoted [Xiao 2025]",1.58,1.58,point,not stated,Xiao2025 PDF p.2,,
+"Air-cooled bank DC, measured 2020 [Güğül 2023]",1.87,1.87,point,not stated,Gugul2023 PDF p.10 Table 12 (KB),,

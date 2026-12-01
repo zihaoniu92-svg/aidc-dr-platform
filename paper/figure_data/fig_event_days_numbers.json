@@ -1,0 +1,46 @@
+{
+ "w22": {
+  "R0_meter_mean_kW": 1817.8630000000005,
+  "R1_meter_mean_kW": 1609.4263888888888,
+  "baseline_mean_kW": 1850.101666666667,
+  "target_mean_kW": 1614.101666666667,
+  "physical_kW": 208.4366111111117,
+  "settled_kW": 240.6752777777781,
+  "baseline_minus_R0_kW": 32.238666666666404,
+  "plant_R0_mean_kW": 192.40970111111113,
+  "plant_R1_mean_kW": 179.68845444444446,
+  "IT_reduction_kW": 187.867666666667,
+  "R0_headroom_mean_kW": 552.9139944444445,
+  "R0_floor_mean_kW": 1264.9490055555555,
+  "target_minus_floor_mean_kW": 349.15266111111146,
+  "target_minus_floor_min_kW": 116.79300000000012,
+  "review_h4": {
+   "settled_kW": 240.6752777777778,
+   "physical_kW": 208.4366111111117,
+   "BL_minus_R0_kW": 32.238666666666404,
+   "peak3h_kW": 59.80266666666667
+  }
+ },
+ "w18": {
+  "R0_meter_mean_kW": 1620.915777777778,
+  "R1_meter_mean_kW": 1488.4605000000001,
+  "baseline_mean_kW": 1729.275,
+  "target_mean_kW": 1493.275,
+  "physical_kW": 132.45527777777784,
+  "settled_kW": 240.81449999999995,
+  "baseline_minus_R0_kW": 108.35922222222212,
+  "plant_R0_mean_kW": 46.55030205555556,
+  "plant_R1_mean_kW": 44.92459461111111,
+  "IT_reduction_kW": 125.61466666666684,
+  "R0_headroom_mean_kW": 522.2848499999999,
+  "R0_floor_mean_kW": 1098.6309277777777,
+  "target_minus_floor_mean_kW": 394.64407222222235,
+  "target_minus_floor_min_kW": 164.22299999999996,
+  "review_h4": {
+   "settled_kW": 240.81450000000004,
+   "physical_kW": 132.45527777777784,
+   "BL_minus_R0_kW": 108.35922222222212,
+   "peak3h_kW": 45.48966666666667
+  }
+ }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512">
+  <rect x="0" y="0" width="256" height="256" fill="#FFFFFF"/>
+  
+  <circle cx="128" cy="128" r="94" fill="#EEF2FF"/>
+  <!-- Control panel frame -->
+  <rect x="46" y="54" width="164" height="148" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="6"/>
+  <!-- Header bar -->
+  <path d="M 46 68 Q 46 54 60 54 L 196 54 Q 210 54 210 68 L 210 82 L 46 82 Z" fill="#E0E7FF"/>
+  <line x1="46" y1="82" x2="210" y2="82" stroke="#1E293B" stroke-width="5"/>
+  <circle cx="66" cy="68" r="4.5" fill="#4F46E5"/>
+  <circle cx="82" cy="68" r="4.5" fill="#10B981"/>
+  <circle cx="98" cy="68" r="4.5" fill="#F59E0B"/>
+  <!-- 3 vertical PID / setpoint sliders (left half) -->
+  <line x1="76" y1="102" x2="76" y2="180" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+  <line x1="76" y1="136" x2="76" y2="180" stroke="#4F46E5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="76" cy="132" r="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="5"/>
+
+  <line x1="108" y1="102" x2="108" y2="180" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+  <line x1="108" y1="118" x2="108" y2="180" stroke="#10B981" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="108" cy="116" r="9" fill="#FFFFFF" stroke="#10B981" stroke-width="5"/>
+
+  <line x1="140" y1="102" x2="140" y2="180" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>
+  <line x1="140" y1="154" x2="140" y2="180" stroke="#4F46E5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="140" cy="152" r="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="5"/>
+
+  <!-- Demand Response lightning / feedback badge (right side) -->
+  <circle cx="178" cy="140" r="24" fill="#FEF3C7" stroke="#D97706" stroke-width="4.5"/>
+  <polygon points="181,122 167,143 177,143 174,158 189,137 179,137" fill="#D97706"/>
+
+</svg>

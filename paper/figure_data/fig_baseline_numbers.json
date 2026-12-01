@@ -1,0 +1,36 @@
+{
+ "w18": {
+  "n": 135,
+  "mean_kW": 29.268386566050342,
+  "sd_kW": 173.82142953455596,
+  "median_kW": 24.72646113144492,
+  "share_abs_gt_118_pct": 36.2962962962963,
+  "min_kW": -452.7298471626525,
+  "max_kW": 817.0704817319888,
+  "identity_max_abs_kW": 8.384404281969182e-13,
+  "n_events_b": 105,
+  "R1_c15_share_all6_slots_pct": 82.85714285714286,
+  "R1_c15_share_physical_ge_0.9C_pct": 37.142857142857146,
+  "R1_c25_share_all6_slots_pct": 62.857142857142854,
+  "R1_c25_share_physical_ge_0.9C_pct": 34.285714285714285,
+  "R1_c35_share_all6_slots_pct": 45.714285714285715,
+  "R1_c35_share_physical_ge_0.9C_pct": 22.857142857142858
+ },
+ "w22": {
+  "n": 125,
+  "mean_kW": 13.109280364523027,
+  "sd_kW": 127.25636873874996,
+  "median_kW": 7.856369900683603,
+  "share_abs_gt_118_pct": 25.6,
+  "min_kW": -295.67608269787434,
+  "max_kW": 543.8271767379395,
+  "identity_max_abs_kW": 8.526512829121202e-13,
+  "n_events_b": 60,
+  "R1_c15_share_all6_slots_pct": 90.0,
+  "R1_c15_share_physical_ge_0.9C_pct": 55.00000000000001,
+  "R1_c25_share_all6_slots_pct": 70.0,
+  "R1_c25_share_physical_ge_0.9C_pct": 55.00000000000001,
+  "R1_c35_share_all6_slots_pct": 45.0,
+  "R1_c35_share_physical_ge_0.9C_pct": 40.0
+ }
+}

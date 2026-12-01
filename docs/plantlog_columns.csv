@@ -1,0 +1,229 @@
+column,name,unit,meaning
+1,t_s,s,time from the simulation start (00:00 local time of the start date)
+2,T_zone,degC,data-hall air temperature
+3,T_db,degC,outdoor dry-bulb temperature
+4,T_wb,degC,outdoor wet-bulb temperature
+5,RH_pct,%,outdoor relative humidity
+6,p_out_Pa,Pa,outdoor air pressure
+7,T_chws,degC,"chilled-water supply temperature (supply header outlet, 10 s sensor lag)"
+8,T_chwr,degC,chilled-water return temperature (mixed return of the three branches)
+9,T_ev_in,degC,"chiller evaporator inlet temperature (return header, after the chilled-water WSE)"
+10,T_cws,degC,cooling-tower leaving water temperature
+11,T_cwr,degC,cooling-water return temperature (to the riser)
+12,Q_air_IT_kW,kW,IT heat to the data-hall air (direct air heat + coolant leakage)
+13,Q_CRAH_kW,kW,heat removed by the data-hall fan coil (CRAH)
+14,Q_env_kW,kW,envelope and lighting heat to the data hall
+15,Q_equip_air_kW,kW,heat from the equipment thermal mass to the data-hall air
+16,m_trim,kg/s,chilled-water flow injected by the trim mixing
+17,m_crah,kg/s,chilled-water flow of the data-hall coil
+18,m_chw_primary,kg/s,load-side chilled-water flow (coils + trim)
+19,m_cw_wse,kg/s,cooling-water flow of the warm-water WSE
+20,wse_on,-,warm-water WSE enabled (always 1)
+21,S_chiller,-,highest capacity share among running chillers
+22,P_comp_kW,kW,compressor power of all chillers
+23,COP,-,chiller plant COP (evaporator heat / compressor power)
+24,Q_evap_kW,kW,evaporator heat of all chillers
+25,Q_cond_kW,kW,condenser heat of all chillers
+26,Q_tower_kW,kW,heat rejected by the cooling tower
+27,Q_evap_max_kW,kW,available capacity of the running chillers
+28,m_cw_cond,kg/s,condenser water flow of all chillers
+29,n_chillers_on,-,number of chillers on (staging decision)
+30,n_chiller_starts,-,cumulative chiller starts
+31,chiller_avail,-,available share of the duty chillers
+32,P_pump_kW,kW,electric power of all pumps
+33,P_fan_kW,kW,electric power of the cooling-tower fan
+34,P_crah_fan_kW,kW,electric power of the data-hall CRAH fans
+35,P_cool_kW,kW,"cooling electric power (compressors, pumps, tower fan, CRAH fans, chiller auxiliaries)"
+36,P_DC_kW,kW,facility (meter) power
+37,PUE_inst,-,instantaneous power usage effectiveness P_DC / P_IT
+38,Q_pump_chw_kW,kW,pump heat into the chilled-water loop
+39,T_tcs_s,degC,cold-plate coolant supply temperature
+40,T_tcs_r,degC,cold-plate coolant return temperature
+41,T_fw_cdu_in,degC,warm water entering the CDU
+42,T_fw_cdu_out,degC,warm water leaving the CDU (entering the WSE)
+43,T_fw_wse_out,degC,warm water leaving the warm-water WSE
+44,T_fws,degC,warm-water supply temperature (after the trim mixing)
+45,T_chip,degC,lumped chip temperature of the fleet
+46,Q_liq_kW,kW,IT heat into the liquid loop (cold-plate heat minus leakage)
+47,Q_leak_kW,kW,coolant heat leakage to the data-hall air
+48,Q_pump_tcs_kW,kW,pump heat into the cold-plate loop
+49,Q_pump_fw_kW,kW,pump heat into the warm-water loop
+50,Q_mix_kW,kW,heat moved from the warm-water to the chilled-water loop by the trim mixing
+51,T_elec,degC,electrical-room air temperature
+52,Q_CRAH_elec_kW,kW,heat removed by the electrical-room fan coil
+53,Q_env_elec_kW,kW,envelope and lighting heat to the electrical room
+54,m_crah_elec,kg/s,chilled-water flow of the electrical-room coil
+55,P_crah_fan_elec_kW,kW,electric power of the electrical-room fan
+56,P_ups_loss_kW,kW,UPS loss
+57,P_dist_loss_kW,kW,power distribution loss
+58,Q_elec_heat_kW,kW,UPS and distribution heat to the electrical room
+59,ups_eta,-,UPS efficiency
+60,m_bypass,kg/s,chilled-water header bypass flow (> 0: return to supply)
+61,T_cd_map,degC,condenser inlet temperature seen by the chiller surrogate (>= 22 degC)
+62,head_pressure_ctrl,-,1 while the tower water is below the 22 degC condenser floor
+63,E_tower_kg_s,kg/s,cooling-tower evaporation
+64,W_drift_kg_s,kg/s,cooling-tower drift
+65,W_blowdown_kg_s,kg/s,cooling-tower blowdown
+66,W_makeup_kg_s,kg/s,cooling-tower make-up water
+67,s_fan,-,tower fan speed ratio
+68,s_fan_cmd,-,tower fan speed command (PI output)
+69,T_cw_set,degC,tower leaving-water set point (filtered)
+70,T_cw_set_raw,degC,tower leaving-water set point before the filter
+71,P_fan_cmd_kW,kW,fan power signal to the cooling-tower block
+72,fan_eta,-,tower fan drive efficiency
+73,wse_any,-,1 when either WSE is enabled
+74,T_chip_hot,degC,chip temperature bound of a fully loaded rack
+75,T_chws_set,degC,chilled-water supply set point
+76,P_IT_budget_kW,kW,IT power budget from the DR controller (1e9 = none)
+77,Q_wse_chw_kW,kW,heat removed by the chilled-water WSE
+78,T_chw_wse_in,degC,chilled water entering the chilled-water WSE
+79,T_chw_wse_out,degC,chilled water leaving the chilled-water WSE
+80,Q_cdu_kW,kW,CDU heat (cold-plate loop to warm water)
+81,Q_wse_fw_kW,kW,heat removed by the warm-water WSE
+82,x_wse,-,share of the warm water through the warm-water WSE
+83,x_wse_lim,-,warm-water WSE bypass PI output
+84,m_cw_wse2,kg/s,cooling-water flow of the chilled-water WSE
+85,wse2_on,-,chilled-water WSE enable
+86,r_wse2,-,chilled-water WSE ramp (0-1 over 300 s)
+87,x_wse2,-,share of the chilled water through the chilled-water WSE
+88,x_wse2_lim,-,chilled-water WSE low-limit PI output
+89,wse2_dTp_K,K,predicted temperature difference of the chilled-water WSE enable rule
+90,wse2_dTa_K,K,actual temperature difference of the chilled-water WSE disable rule
+91,T_fws_set,degC,warm-water supply set point
+92,m_ev_total,kg/s,chilled-water flow through all evaporators
+93,dr_BL_kW,kW,settlement baseline of the current event
+94,dr_target_kW,kW,meter power target
+95,dr_phase,-,"DR phase: 0 none, 1 ramp-down, 2 event, 3 ramp-up, 4 release window"
+96,dr_B_IT_kW,kW,IT budget before the idle-power floor
+97,dr_shortfall_kW,kW,power shortfall of the reachable IT power
+98,dr_cap_ok,-,capping allowed (1)
+99,dr_budget_basis,-,"budget basis: 0 IT power, 1 GPU-board power"
+100,dr_rel_frac,-,backlog release share (R3; -1 = no window)
+101,dr_k_res,-,node reservation (R3)
+102,dr_infeasible,-,1 when the commitment is out of reach
+103,dr_E_exc_kWh,kWh,excess meter energy in the current settlement slot
+104,P_chiller_extra_kW,kW,chiller auxiliary and drive losses
+105,COP_unit,-,chiller COP including auxiliaries
+106,n_comp_on,-,number of compressors running
+107,T_equip,degC,data-hall equipment temperature
+108,T_equip_elec,degC,electrical-room equipment temperature
+109,T_sa,degC,data-hall supply-air temperature
+110,T_sa_elec,degC,electrical-room supply-air temperature
+111,Q_equip_air_elec_kW,kW,heat from the electrical-room equipment to its air
+112,Q_room_net_kW,kW,net heat to the data-hall air
+113,Q_room_net_elec_kW,kW,net heat to the electrical-room air
+114,crah_valve,-,data-hall coil valve opening
+115,crah_elec_valve,-,electrical-room coil valve opening
+116,crah_f,-,data-hall CRAH fan speed ratio
+117,crah_elec_f,-,electrical-room fan speed ratio
+118,m_chw_pump,kg/s,chilled-water flow used for the pump power (larger of load and plant side)
+119,P_gpu_nodes_kW,kW,wall power of the GPU nodes
+120,P_cpu_srv_kW,kW,wall power of the CPU servers
+121,P_IT_kW,kW,IT power
+122,Q_cp_kW,kW,heat captured by the cold plates
+123,Q_air_direct_kW,kW,IT heat released directly to air
+124,u_gpu,-,activity-weighted GPU utilisation
+125,u_host,-,host-CPU utilisation of the GPU nodes
+126,u_cpu,-,CPU-server utilisation
+127,n_run,-,running jobs
+128,n_wait_nd,-,waiting non-deferrable jobs
+129,n_wait_d,-,waiting deferrable jobs
+130,wait_d_gpu_eq,GPU,GPU demand of the waiting deferrable jobs
+131,backlog_d_gpu_h,GPU h,deferrable backlog
+132,late_cum,-,cumulative jobs finished late
+133,started_cum,-,cumulative job starts
+134,completed_cum,-,cumulative completions
+135,arrived_cum,-,cumulative arrivals
+136,viol_nd_cum,-,"cumulative deadline violations, non-deferrable jobs"
+137,viol_d_cum,-,"cumulative deadline violations, deferrable jobs"
+138,tard_cum_h,h,cumulative tardiness
+139,wait_nd_cum_h,h,"cumulative waiting time, non-deferrable jobs"
+140,wait_d_cum_h,h,"cumulative waiting time, deferrable jobs"
+141,started_nd_cum,-,"cumulative starts, non-deferrable jobs"
+142,started_d_cum,-,"cumulative starts, deferrable jobs"
+143,min_slack_d_h,h,smallest slack of a waiting deferrable job (999 = none)
+144,n_at_risk_d,-,waiting deferrable jobs that must start within 1 h
+145,oldest_wait_nd_h,h,"longest wait, non-deferrable queue"
+146,oldest_wait_d_h,h,"longest wait, deferrable queue"
+147,E_IT_kWh_cum,kWh,cumulative IT energy
+148,work_gpu_h_cum,GPU h,cumulative allocated GPU-hours
+149,P_def_queued_kW,kW,start power of the queued deferrable jobs
+150,P_fans_kW,kW,server fan power
+151,P_psu_loss_kW,kW,server power-supply loss
+152,a_gpu,-,allocated GPU share
+153,cap_factor,-,power-cap factor of the deferrable GPU jobs (1 = no cap)
+154,n_capped,-,capped jobs
+155,delay_gpu_h_cum,GPU h,cumulative work delayed by capping
+156,free_nodes,-,fully free GPU nodes
+157,n_proj_late,-,waiting jobs projected to finish late
+158,P_def_headroom_kW,kW,IT power that capping the deferrable jobs to their floor could still shed
+159,P_gpu_board_kW,kW,GPU board power
+160,P_gpu_def_headroom_kW,kW,GPU-board power that capping could still shed
+161,rel_released_gpu_h,GPU h,event backlog released (R3)
+162,rel_pending_gpu_h,GPU h,event backlog still queued (R3)
+163,res_active,-,node reservation in force (R3)
+164,P_over_budget_kW,kW,controlled power above the budget after capping
+165,Q_evap_1,kW,chiller 1: evaporator heat
+166,Q_cond_1,kW,chiller 1: condenser heat
+167,P_comp_1,kW,chiller 1: compressor power
+168,u_1,-,chiller 1: compressor load ratio
+169,S_ramped_1,-,chiller 1: capacity share after soft load and compressor lag
+170,u_lo_1,-,chiller 1: lowest load ratio
+171,r_ev_1,-,chiller 1: evaporator flow ratio to design
+172,Te_1,degC,chiller 1: evaporating temperature
+173,Tc_1,degC,chiller 1: condensing temperature
+174,Tdis_1,degC,chiller 1: discharge temperature
+175,Tchw_out_1,degC,chiller 1: leaving chilled-water temperature
+176,Q_max_1,kW,chiller 1: capacity at the highest load ratio
+177,ch_pump_on_1,-,chiller 1: isolation valve and condenser pump on
+178,ch_comp_on_1,-,chiller 1: compressor enabled
+179,at_ulo_1,-,chiller 1: 1 at the lowest load ratio
+180,out_env_1,-,chiller 1: 1 when an input lies outside the fitted range
+181,Q_evap_2,kW,chiller 2: evaporator heat
+182,Q_cond_2,kW,chiller 2: condenser heat
+183,P_comp_2,kW,chiller 2: compressor power
+184,u_2,-,chiller 2: compressor load ratio
+185,S_ramped_2,-,chiller 2: capacity share after soft load and compressor lag
+186,u_lo_2,-,chiller 2: lowest load ratio
+187,r_ev_2,-,chiller 2: evaporator flow ratio to design
+188,Te_2,degC,chiller 2: evaporating temperature
+189,Tc_2,degC,chiller 2: condensing temperature
+190,Tdis_2,degC,chiller 2: discharge temperature
+191,Tchw_out_2,degC,chiller 2: leaving chilled-water temperature
+192,Q_max_2,kW,chiller 2: capacity at the highest load ratio
+193,ch_pump_on_2,-,chiller 2: isolation valve and condenser pump on
+194,ch_comp_on_2,-,chiller 2: compressor enabled
+195,at_ulo_2,-,chiller 2: 1 at the lowest load ratio
+196,out_env_2,-,chiller 2: 1 when an input lies outside the fitted range
+197,Q_evap_3,kW,chiller 3: evaporator heat
+198,Q_cond_3,kW,chiller 3: condenser heat
+199,P_comp_3,kW,chiller 3: compressor power
+200,u_3,-,chiller 3: compressor load ratio
+201,S_ramped_3,-,chiller 3: capacity share after soft load and compressor lag
+202,u_lo_3,-,chiller 3: lowest load ratio
+203,r_ev_3,-,chiller 3: evaporator flow ratio to design
+204,Te_3,degC,chiller 3: evaporating temperature
+205,Tc_3,degC,chiller 3: condensing temperature
+206,Tdis_3,degC,chiller 3: discharge temperature
+207,Tchw_out_3,degC,chiller 3: leaving chilled-water temperature
+208,Q_max_3,kW,chiller 3: capacity at the highest load ratio
+209,ch_pump_on_3,-,chiller 3: isolation valve and condenser pump on
+210,ch_comp_on_3,-,chiller 3: compressor enabled
+211,at_ulo_3,-,chiller 3: 1 at the lowest load ratio
+212,out_env_3,-,chiller 3: 1 when an input lies outside the fitted range
+213,Q_evap_4,kW,chiller 4: evaporator heat
+214,Q_cond_4,kW,chiller 4: condenser heat
+215,P_comp_4,kW,chiller 4: compressor power
+216,u_4,-,chiller 4: compressor load ratio
+217,S_ramped_4,-,chiller 4: capacity share after soft load and compressor lag
+218,u_lo_4,-,chiller 4: lowest load ratio
+219,r_ev_4,-,chiller 4: evaporator flow ratio to design
+220,Te_4,degC,chiller 4: evaporating temperature
+221,Tc_4,degC,chiller 4: condensing temperature
+222,Tdis_4,degC,chiller 4: discharge temperature
+223,Tchw_out_4,degC,chiller 4: leaving chilled-water temperature
+224,Q_max_4,kW,chiller 4: capacity at the highest load ratio
+225,ch_pump_on_4,-,chiller 4: isolation valve and condenser pump on
+226,ch_comp_on_4,-,chiller 4: compressor enabled
+227,at_ulo_4,-,chiller 4: 1 at the lowest load ratio
+228,out_env_4,-,chiller 4: 1 when an input lies outside the fitted range

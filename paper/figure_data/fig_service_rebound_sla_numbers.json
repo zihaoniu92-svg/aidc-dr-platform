@@ -1,0 +1,132 @@
+{
+ "grid_mismatch_vs_sla_safe_commitment": 0,
+ "shares_mismatch_vs_sla_summary": 0,
+ "spearman_safe_commitment_vs_R0_headroom": 0.2626487207807846,
+ "n_cells": 55,
+ "cells_by_safe_commitment": {
+  "0": 23,
+  "236": 8,
+  "393": 5,
+  "550": 19
+ },
+ "cells_by_window_and_safe": {
+  "w18": {
+   "0": 14,
+   "236": 7,
+   "393": 2,
+   "550": 12
+  },
+  "w22": {
+   "0": 9,
+   "236": 1,
+   "393": 3,
+   "550": 7
+  }
+ },
+ "nd_first_cells": [
+  {
+   "window": "w18",
+   "table": "A",
+   "date": "2018-01-25",
+   "first_breach_kW": 393.0
+  },
+  {
+   "window": "w18",
+   "table": "A",
+   "date": "2018-01-26",
+   "first_breach_kW": 393.0
+  },
+  {
+   "window": "w18",
+   "table": "C",
+   "date": "2018-01-22",
+   "first_breach_kW": 550.0
+  },
+  {
+   "window": "w18",
+   "table": "C",
+   "date": "2018-01-23",
+   "first_breach_kW": 550.0
+  },
+  {
+   "window": "w18",
+   "table": "D",
+   "date": "2018-01-23",
+   "first_breach_kW": 393.0
+  },
+  {
+   "window": "w18",
+   "table": "E",
+   "date": "2018-02-02",
+   "first_breach_kW": 236.0
+  },
+  {
+   "window": "w22",
+   "table": "C",
+   "date": "2022-06-27",
+   "first_breach_kW": 550.0
+  },
+  {
+   "window": "w22",
+   "table": "C",
+   "date": "2022-06-28",
+   "first_breach_kW": 550.0
+  },
+  {
+   "window": "w22",
+   "table": "D",
+   "date": "2022-06-28",
+   "first_breach_kW": 236.0
+  }
+ ],
+ "shares": [
+  {
+   "window": "w18",
+   "commitment_kW": 236,
+   "share_any_pct": 40.0,
+   "share_nd_pct": 2.9,
+   "def_new_total": 65,
+   "nd_new_total": 228
+  },
+  {
+   "window": "w18",
+   "commitment_kW": 393,
+   "share_any_pct": 60.0,
+   "share_nd_pct": 14.3,
+   "def_new_total": 104,
+   "nd_new_total": 251
+  },
+  {
+   "window": "w18",
+   "commitment_kW": 550,
+   "share_any_pct": 65.7,
+   "share_nd_pct": 20.0,
+   "def_new_total": 141,
+   "nd_new_total": 220
+  },
+  {
+   "window": "w22",
+   "commitment_kW": 236,
+   "share_any_pct": 45.0,
+   "share_nd_pct": 5.0,
+   "def_new_total": 79,
+   "nd_new_total": 3
+  },
+  {
+   "window": "w22",
+   "commitment_kW": 393,
+   "share_any_pct": 50.0,
+   "share_nd_pct": 5.0,
+   "def_new_total": 84,
+   "nd_new_total": 3
+  },
+  {
+   "window": "w22",
+   "commitment_kW": 550,
+   "share_any_pct": 65.0,
+   "share_nd_pct": 25.0,
+   "def_new_total": 88,
+   "nd_new_total": 74
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "S2_base": {
+  "max_load_kW": 1220.80545219923,
+  "time": "2022-08-02 12:57:00",
+  "T_wb_C": 28.50988,
+  "cap3_kW": 1689.3604662569849,
+  "margin_kW": 468.55501405775476,
+  "margin_pct_of_cap3": 27.735644548135078,
+  "minutes_3_compressors": 406,
+  "minutes_4_compressors": 0
+ },
+ "S2_start0710": {
+  "max_load_kW": 1238.6,
+  "time": "2022-08-01 15:02:00",
+  "T_wb_C": 29.1973,
+  "cap3_kW": 1620.969,
+  "margin_kW": 382.36900000000014,
+  "margin_pct_of_cap3": 23.588915025518695,
+  "minutes_3_compressors": 9446,
+  "minutes_4_compressors": 0
+ },
+ "S4_max": {
+  "R1_T_fws_ev_max": 29.9788512532203,
+  "R2_T_fws_ev_max": 31.701262770345,
+  "R1_T_chws_ev_max": 14.2333235234885,
+  "R2_T_chws_ev_max": 15.2440528658279,
+  "R1_T_zone_ev_max": 27.0833544195235,
+  "R2_T_zone_ev_max": 27.0945384399952,
+  "R1_T_chip_hot_ev_max": 63.1768435669635,
+  "R2_T_chip_hot_ev_max": 64.9313840974097
+ },
+ "S6_check_this_study_excl": 1.087742611884572
+}

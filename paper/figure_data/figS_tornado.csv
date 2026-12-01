@@ -1,0 +1,21 @@
+parameter,variant_en,method,dPUE,dP15
+Job-table start week,week of 10 Jul,simulated (full-year run),0.0004671622155867,44.91061631947059
+Tower set-point offset (WSE2 on),2 K (base 4 K),simulated (full-year run),-0.001477807139663,0.0026163194706896
+Cold-plate capture share,0.98/0.95,simulated (full-year run),-0.0032234788519129,-14.501383680529216
+Cold-plate capture share,0.85/0.80,simulated (full-year run),0.00199943698167,9.039949652804353
+Cooling-tower approach,3 K,simulated (full-year run),-0.0049005555902656,-7.162050347195873
+Cooling-tower approach,6 K,simulated (full-year run),0.0113378696476533,44.03394965280404
+UPS efficiency curve,−1 point,computed offline,0.011860286375591,22.79115463423113
+UPS efficiency curve,+1 point,computed offline,-0.0115122695200297,-22.01048139283648
+Distribution loss,0.5 %,computed offline,-0.005438413090215,-10.449649335057984
+Distribution loss,2 %,computed offline,0.0109486705129124,21.116106536072493
+Pump heads,−30 %,computed offline,-0.009598693052768,-16.631452153612827
+Pump heads,+30 %,computed offline,0.009598693052768,16.63145215361328
+Pump efficiency,0.80,computed offline,-0.0039994554386533,-6.929771730671746
+Pump efficiency,0.60,computed offline,0.0053326072515378,9.239695640896116
+Tower-fan specific power,−30 %,computed offline,-0.0065857874731481,-12.523381580842395
+Tower-fan specific power,+30 %,computed offline,0.0065857874731481,13.267251275194212
+Coil-fan specific power,−30 %,computed offline,-0.0013096800044985,-2.6551645652971274
+Coil-fan specific power,+30 %,computed offline,0.0013096800044985,2.655164565297582
+Compressor power,−10 %,computed offline,-0.0028442190555348,-11.585761979727067
+Compressor power,+10 %,computed offline,0.0028442190555348,11.585761979727522

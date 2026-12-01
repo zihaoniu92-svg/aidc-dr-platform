@@ -1,0 +1,45 @@
+{
+ "PUE0": 1.132938763229516,
+ "single_parameter_max_deviation": 8.500145032286355e-17,
+ "rows": [
+  {
+   "method": "Root-sum-square, 11 parameters",
+   "dPUE_low": -0.01897,
+   "dPUE_high": 0.02381,
+   "PUE_low": 1.11396,
+   "PUE_high": 1.15675
+  },
+  {
+   "method": "Linear sum, 7 offline parameters",
+   "dPUE_low": -0.04129,
+   "dPUE_high": 0.04848,
+   "PUE_low": 1.09165,
+   "PUE_high": 1.18142
+  },
+  {
+   "method": "Joint worst case, 7 offline parameters",
+   "dPUE_low": -0.03985,
+   "dPUE_high": 0.05058,
+   "PUE_low": 1.09309,
+   "PUE_high": 1.18352
+  },
+  {
+   "method": "Joint 7 offline + linear sum of 4 simulated",
+   "dPUE_low": -0.04945,
+   "dPUE_high": 0.06438,
+   "PUE_low": 1.08349,
+   "PUE_high": 1.19732
+  },
+  {
+   "method": "Linear sum, 11 parameters",
+   "dPUE_low": -0.05089,
+   "dPUE_high": 0.06228,
+   "PUE_low": 1.08205,
+   "PUE_high": 1.19522
+  }
+ ],
+ "interaction_joint_minus_linear_7": [
+  0.0014395076204723328,
+  0.002099485857511199
+ ]
+}

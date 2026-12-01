@@ -1,0 +1,13 @@
+# Normalise line endings of text files; never touch binary files.
+* text=auto
+*.m    text diff=matlab
+*.md   text
+*.csv  text
+*.json text
+*.cff  text
+*.svg  text
+*.slx  binary
+*.mat  binary
+*.gz   binary
+*.png  binary
+*.pdf  binary

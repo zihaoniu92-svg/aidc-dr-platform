@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below. The reference of the paper will be added on publication."
+title: "AI data-centre demand-response platform: a job-to-cooling-tower Simulink/Simscape model"
+type: software
+authors:
+  - family-names: Niu
+    given-names: Zihao
+    affiliation: Kyushu University
+version: 1.0.0
+license: MIT
+keywords:
+  - data centre
+  - liquid cooling
+  - demand response
+  - Simscape
+  - GPU cluster

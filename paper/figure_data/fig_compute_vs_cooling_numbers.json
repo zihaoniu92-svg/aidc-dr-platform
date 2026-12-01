@@ -1,0 +1,58 @@
+{
+ "a": {
+  "w22": {
+   "n_event_tables": 20,
+   "IT_kW": 1400.53,
+   "UPS_dist_kW": 64.07,
+   "comp_kW": 96.73,
+   "tower_fan_kW": 40.01,
+   "pump_kW": 52.15,
+   "other_kW": 9.19,
+   "P_DC_kW": 1662.68,
+   "IT_share_pct": 84.23
+  },
+  "w18": {
+   "n_event_tables": 35,
+   "IT_kW": 1431.59,
+   "UPS_dist_kW": 64.78,
+   "comp_kW": 0.0,
+   "tower_fan_kW": 10.29,
+   "pump_kW": 36.81,
+   "other_kW": 6.86,
+   "P_DC_kW": 1550.33,
+   "IT_share_pct": 92.34
+  }
+ },
+ "b_median": {
+  "w18": {
+   "compute_headroom": 444.09,
+   "cooling_realised_R2": 0.72,
+   "cooling_upper_bound": 9.56
+  },
+  "w22": {
+   "compute_headroom": 435.96,
+   "cooling_realised_R2": 22.91,
+   "cooling_upper_bound": 137.54
+  }
+ },
+ "b_mean": {
+  "w18": {
+   "compute_headroom": 457.98,
+   "cooling_realised_R2": 0.95,
+   "cooling_upper_bound": 10.29
+  },
+  "w22": {
+   "compute_headroom": 438.46,
+   "cooling_realised_R2": 21.09,
+   "cooling_upper_bound": 136.74
+  }
+ },
+ "cooling_ub_over_headroom_median_pct": {
+  "w18": 2.2,
+  "w22": 31.5
+ },
+ "realised_over_headroom_median_pct": {
+  "w18": 0.2,
+  "w22": 5.3
+ }
+}

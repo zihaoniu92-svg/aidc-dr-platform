@@ -1,0 +1,114 @@
+{
+ "fig_baseline": {
+  "file": "fig_baseline",
+  "width_mm": 190.0,
+  "height_mm": 80.0,
+  "paper_number": "Fig. 7",
+  "section": "4.3.4"
+ },
+ "fig_compute_vs_cooling": {
+  "file": "fig_compute_vs_cooling",
+  "width_mm": 190.0,
+  "height_mm": 82.0,
+  "paper_number": "Fig. 6",
+  "section": "4.3.3"
+ },
+ "fig_event_days": {
+  "file": "fig_event_days",
+  "width_mm": 190.0,
+  "height_mm": 110.0,
+  "paper_number": "Fig. 4",
+  "section": "4.3.1"
+ },
+ "fig_headroom_limit": {
+  "file": "fig_headroom_limit",
+  "width_mm": 190.0,
+  "height_mm": 80.0,
+  "paper_number": "Fig. 5",
+  "section": "4.3.2"
+ },
+ "fig_it_validation": {
+  "file": "fig_it_validation",
+  "width_mm": 190.0,
+  "height_mm": 62.0,
+  "paper_number": "Fig. 2",
+  "section": "4.1"
+ },
+ "fig_service_rebound": {
+  "file": "fig_service_rebound",
+  "width_mm": 190.0,
+  "height_mm": 76.0,
+  "paper_number": "Fig. 8",
+  "section": "4.3.5"
+ },
+ "fig_typical_year": {
+  "file": "fig_typical_year",
+  "width_mm": 190.0,
+  "height_mm": 118.0,
+  "paper_number": "Fig. 3",
+  "section": "4.2"
+ },
+ "figS_chiller_margin": {
+  "file": "figS_chiller_margin",
+  "width_mm": 140.0,
+  "height_mm": 70.0,
+  "paper_number": "Fig. S2",
+  "note": "S4"
+ },
+ "figS_chiller_surrogate": {
+  "file": "figS_chiller_surrogate",
+  "width_mm": 190.0,
+  "height_mm": 66.0,
+  "paper_number": "Fig. S1",
+  "note": "S4"
+ },
+ "figS_consecutive_events": {
+  "file": "figS_consecutive_events",
+  "width_mm": 190.0,
+  "height_mm": 82.0,
+  "paper_number": "Fig. S7",
+  "note": "S6"
+ },
+ "figS_plant_temps": {
+  "file": "figS_plant_temps",
+  "width_mm": 190.0,
+  "height_mm": 110.0,
+  "paper_number": "Fig. S3",
+  "note": "S4"
+ },
+ "figS_pue_literature": {
+  "file": "figS_pue_literature",
+  "width_mm": 190.0,
+  "height_mm": 128.0,
+  "paper_number": "Fig. S6",
+  "note": "S5"
+ },
+ "figS_r2_temps": {
+  "file": "figS_r2_temps",
+  "width_mm": 190.0,
+  "height_mm": 62.0,
+  "paper_number": "Fig. S4",
+  "note": "S4"
+ },
+ "figS_service_cost": {
+  "file": "figS_service_cost",
+  "width_mm": 190.0,
+  "height_mm": 110.0,
+  "paper_number": "Fig. S9",
+  "note": "S6"
+ },
+ "figS_slot_compliance": {
+  "file": "figS_slot_compliance",
+  "width_mm": 140.0,
+  "height_mm": 62.0,
+  "paper_number": "Fig. S8",
+  "note": "S6"
+ },
+ "figS_tornado": {
+  "file": "figS_tornado",
+  "width_mm": 140.0,
+  "height_mm": 80.0,
+  "paper_number": "Fig. S5",
+  "note": "S5"
+ }
+}

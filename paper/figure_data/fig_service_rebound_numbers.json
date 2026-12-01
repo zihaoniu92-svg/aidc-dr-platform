@@ -1,0 +1,60 @@
+{
+ "capping_loss_by_level": [
+  {
+   "window": "w18",
+   "variant": "R1_c15",
+   "min": 1549.0,
+   "median": 2111.0,
+   "max": 6253.0
+  },
+  {
+   "window": "w18",
+   "variant": "R1_c25",
+   "min": 4432.0,
+   "median": 5553.0,
+   "max": 9747.0
+  },
+  {
+   "window": "w18",
+   "variant": "R1_c35",
+   "min": 10140.0,
+   "median": 10765.0,
+   "max": 11535.0
+  },
+  {
+   "window": "w22",
+   "variant": "R1_c15",
+   "min": 737.0,
+   "median": 1419.0,
+   "max": 3057.0
+  },
+  {
+   "window": "w22",
+   "variant": "R1_c25",
+   "min": 2404.0,
+   "median": 3178.0,
+   "max": 4963.0
+  },
+  {
+   "window": "w22",
+   "variant": "R1_c35",
+   "min": 3945.0,
+   "median": 6500.0,
+   "max": 7095.0
+  }
+ ],
+ "met_gpu_h_d_min": 0.9942043149373784,
+ "w18": {
+  "n": 105,
+  "median_rebound_over_physical_pct": 18.827486017060057,
+  "n_peak3h_gt_200": 17,
+  "max_peak3h_kW": 472.8923333333333
+ },
+ "w22": {
+  "n": 60,
+  "median_rebound_over_physical_pct": 8.480493460408258,
+  "n_peak3h_gt_200": 6,
+  "max_peak3h_kW": 384.4623333333335
+ },
+ "n_peak3h_gt_200_total": 23
+}

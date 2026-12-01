@@ -1,0 +1,13 @@
+# simulation outputs and build artefacts
+results/
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.mex*
+# unpacked by setup_platform.m from jobs.csv.gz
+data/jobs/**/jobs.csv
+# operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,133 @@
+{
+ "format": "dr_events_v1",
+ "simOrigin": "2018-01-01T00:00:00+09:00",
+ "events": [
+  {
+   "program": "hatsudo_shirei",
+   "notice_t": "2018-01-22T14:00:00+09:00",
+   "start_t": "2018-01-22T17:00:00+09:00",
+   "end_t": "2018-01-22T20:00:00+09:00",
+   "commitment_kW": 236.0,
+   "notice_s": 1864800.0,
+   "start_s": 1875600.0,
+   "end_s": 1886400.0,
+   "ramp_min": 15,
+   "source": "historical",
+   "record": "d0122",
+   "notice_status": "scheme_min_lead",
+   "tightest_slot": null
+  },
+  {
+   "program": "hatsudo_shirei",
+   "notice_t": "2018-01-23T14:00:00+09:00",
+   "start_t": "2018-01-23T17:00:00+09:00",
+   "end_t": "2018-01-23T20:00:00+09:00",
+   "commitment_kW": 236.0,
+   "notice_s": 1951200.0,
+   "start_s": 1962000.0,
+   "end_s": 1972800.0,
+   "ramp_min": 15,
+   "source": "historical",
+   "record": "d0123",
+   "notice_status": "scheme_min_lead",
+   "tightest_slot": null
+  },
+  {
+   "program": "hatsudo_shirei",
+   "notice_t": "2018-01-24T14:00:00+09:00",
+   "start_t": "2018-01-24T17:00:00+09:00",
+   "end_t": "2018-01-24T20:00:00+09:00",
+   "commitment_kW": 236.0,
+   "notice_s": 2037600.0,
+   "start_s": 2048400.0,
+   "end_s": 2059200.0,
+   "ramp_min": 15,
+   "source": "historical",
+   "record": "d0124",
+   "notice_status": "scheme_min_lead",
+   "tightest_slot": null
+  },
+  {
+   "program": "hatsudo_shirei",
+   "notice_t": "2018-01-25T14:00:00+09:00",
+   "start_t": "2018-01-25T17:00:00+09:00",
+   "end_t": "2018-01-25T20:00:00+09:00",
+   "commitment_kW": 236.0,
+   "notice_s": 2124000.0,
+   "start_s": 2134800.0,
+   "end_s": 2145600.0,
+   "ramp_min": 15,
+   "source": "historical",
+   "record": "d0125",
+   "notice_status": "scheme_min_lead",
+   "tightest_slot": null
+  },
+  {
+   "program": "hatsudo_shirei",
+   "notice_t": "2018-01-26T14:00:00+09:00",
+   "start_t": "2018-01-26T17:00:00+09:00",
+   "end_t": "2018-01-26T20:00:00+09:00",
+   "commitment_kW": 236.0,
+   "notice_s": 2210400.0,
+   "start_s": 2221200.0,
+   "end_s": 2232000.0,
+   "ramp_min": 15,
+   "source": "historical",
+   "record": "d0126",
+   "notice_status": "scheme_min_lead",
+   "tightest_slot": null
+  },
+  {
+   "program": "hatsudo_shirei",
+   "notice_t": "2018-02-01T14:00:00+09:00",
+   "start_t": "2018-02-01T17:00:00+09:00",
+   "end_t": "2018-02-01T20:00:00+09:00",
+   "commitment_kW": 236.0,
+   "notice_s": 2728800.0,
+   "start_s": 2739600.0,
+   "end_s": 2750400.0,
+   "ramp_min": 15,
+   "source": "historical",
+   "record": "d0201",
+   "notice_status": "scheme_min_lead",
+   "tightest_slot": null
+  },
+  {
+   "program": "hatsudo_shirei",
+   "notice_t": "2018-02-02T14:00:00+09:00",
+   "start_t": "2018-02-02T17:00:00+09:00",
+   "end_t": "2018-02-02T20:00:00+09:00",
+   "commitment_kW": 236.0,
+   "notice_s": 2815200.0,
+   "start_s": 2826000.0,
+   "end_s": 2836800.0,
+   "ramp_min": 15,
+   "source": "historical",
+   "record": "d0202",
+   "notice_status": "scheme_min_lead",
+   "tightest_slot": null
+  }
+ ],
+ "meta": {
+  "example": "tokyo2018",
+  "set": "cold_wave",
+  "program": "hatsudo_shirei",
+  "holidays": [
+   "2017-10-09",
+   "2017-11-03",
+   "2017-11-23",
+   "2017-12-23",
+   "2018-01-01",
+   "2018-01-08",
+   "2018-02-11",
+   "2018-02-12",
+   "2018-03-21"
+  ],
+  "advisory_days": [],
+  "commitment_kW": 236.0,
+  "baseline": {
+   "method": "high4of5_same_day_adjustment",
+   "lookback_days": 30
+  }
+ }
+}
