@@ -3,7 +3,7 @@ function setup_platform()
 %   Run once per MATLAB session (run_platform calls it as well). It
 %     * adds src/ (MATLAB System classes and helpers) and model/ to the MATLAB path,
 %     * checks that Simulink, Simscape and Simscape Fluids are installed,
-%     * unpacks the example job table data/jobs/p2_dr/jobs.csv.gz on first use.
+%     * unpacks the example job table data/jobs/example/jobs.csv.gz on first use.
 root = fileparts(mfilename('fullpath'));
 addpath(fullfile(root, 'src'), fullfile(root, 'model'));
 

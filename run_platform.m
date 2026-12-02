@@ -7,8 +7,8 @@ function out = run_platform(varargin)
 %     'StartDate'     simulation origin 'yyyy-mm-dd', t = 0 at 00:00 local time (JST)   '2022-06-06'
 %     'StopTime'      simulation length (s)                                             600
 %     'WeatherFile'   minute weather CSV (format in data/README.md)                     'data/weather/tokyo_2022-06-01_2022-07-10.csv'
-%     'JobsFile'      job table CSV                                                     'data/jobs/p2_dr/jobs.csv'
-%     'ActivityFile'  GPU activity multiplier per 60 s step ('' = none)                 'data/jobs/p2_dr/activity_profile.csv'
+%     'JobsFile'      job table CSV                                                     'data/jobs/example/jobs.csv'
+%     'ActivityFile'  GPU activity multiplier per 60 s step ('' = none)                 'data/jobs/example/activity_profile.csv'
 %     'WarmupDays'    scheduler warm-up simulated before t = 0 (days)                   1
 %     'EventsFile'    demand-response events JSON ('' = no events)                      'data/events/smoke_2022-06-08.json'
 %     'Strategy'      demand-response strategy 'R0' | 'R1' | 'R2' | 'R3'                'R1'
@@ -24,7 +24,7 @@ function out = run_platform(varargin)
 %     meta.json       options, MATLAB release and run time
 %   out.log is the same minute log as a table; out.files lists the written files.
 %
-%   Example: out = run_platform('Name', 'R1_c25', 'StartDate', '2022-06-06', 'StopTime', 25*86400, ...
+%   Example: out = run_platform('Name', 'R1_c25', 'StartDate', '2022-06-06', 'StopTime', 26*86400, ...
 %                'EventsFile', 'data/events/tokyo2022_consecutive_c25.json', 'Strategy', 'R1');
 
 o = inputParser;
@@ -32,8 +32,8 @@ o.addParameter('Name', 'smoke', @(x) ischar(x) || isstring(x));
 o.addParameter('StartDate', '2022-06-06', @(x) ischar(x) || isstring(x));
 o.addParameter('StopTime', 600, @(x) isnumeric(x) && isscalar(x) && x > 0);
 o.addParameter('WeatherFile', 'data/weather/tokyo_2022-06-01_2022-07-10.csv');
-o.addParameter('JobsFile', 'data/jobs/p2_dr/jobs.csv');
-o.addParameter('ActivityFile', 'data/jobs/p2_dr/activity_profile.csv');
+o.addParameter('JobsFile', 'data/jobs/example/jobs.csv');
+o.addParameter('ActivityFile', 'data/jobs/example/activity_profile.csv');
 o.addParameter('WarmupDays', 1, @(x) isnumeric(x) && isscalar(x) && x >= 0);
 o.addParameter('EventsFile', 'data/events/smoke_2022-06-08.json');
 o.addParameter('Strategy', 'R1', @(x) any(strcmp(x, {'R0', 'R1', 'R2', 'R3'})));

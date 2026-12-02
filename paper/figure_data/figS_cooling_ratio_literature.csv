@@ -1,7 +1,7 @@
 label,low_pct,high_pct,kind,basis,counted,source
 "This study, warm-water cold plate, Tokyo",8.688919179463179,,point,annual,"pumps, compressors, tower and coil fans, chiller aux.",model result
-"Air–liquid hybrid 3:7, 21 cities [Ran 2026]",5.9,9.1,range,annual,all cooling equipment,"Ran2026 PDF p.1, p.13-14 (KB)"
-"Free cooling + chillers, Denmark [Jerez Monsalves 2023]",9.8,,point,annual,chillers and free cooling only; no pumps or fans,"JerezMonsalves2023 PDF p.7, p.12 (KB)"
-"Immersion + WSE, Seoul [Ham 2026]",13.0,,point,annual,all cooling equipment,"Ham2026 PDF p.6, p.8-9 (KB)"
-"Air-cooled, no economiser, Seoul [Ham 2026]",21.0,,point,annual,all cooling equipment,Ham2026 PDF p.8 (KB)
-"Air-cooled, 6.5–16.5 °C CHW, full load [Moazamigoodarzi 2019]",24.0,38.0,range,single condition,chillers and terminal fans only,"Moazamigoodarzi2019 PDF p.7, p.9 (KB)"
+"Air–liquid hybrid 3:7, 21 cities [S27]",5.9,9.1,range,annual,all cooling equipment,"Ran2026 PDF p.1, p.13-14 (KB)"
+"Free cooling + chillers, Denmark [S36]",9.8,,point,annual,chillers and free cooling only; no pumps or fans,"JerezMonsalves2023 PDF p.7, p.12 (KB)"
+"Immersion + WSE, Seoul [S29]",13.0,,point,annual,all cooling equipment,"Ham2026 PDF p.6, p.8-9 (KB)"
+"Air-cooled, no economizer, Seoul [S29]",21.0,,point,annual,all cooling equipment,Ham2026 PDF p.8 (KB)
+"Air-cooled, 6.5–16.5 °C CHW, full load [S37]",24.0,38.0,range,single condition,chillers and terminal fans only,"Moazamigoodarzi2019 PDF p.7, p.9 (KB)"

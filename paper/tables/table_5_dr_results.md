@@ -11,4 +11,4 @@
 |  | R1 550 | 426 (165–616) | 23 | 46 | 10,765 (10,140–11,535) | 3.7 | 22.5 |
 |  | R2 236 | 190 (1–369) | 37 | 83 | 2,098 (1,523–6,236) | 1.7 | – |
 
-Note: Sample sizes in parentheses (events × job tables). Capping loss is whole-run median (range) over five job tables. Late def. jobs: new deadline violations as a share of deferrable jobs arriving on event days (event-level shares in Fig. Fig. 8b and Table S10). Rebound: median R_3h divided by physical reduction (omitted for R2). Extended metrics in Table S10.
+Note: Sample sizes in parentheses (events × job tables). Capping loss is whole-run median (range) over five job tables. Late def. jobs: new deadline violations as a share of deferrable jobs arriving on event days (event-level shares in Section 4.3.5). Rebound: median R<sub>3h</sub> divided by physical reduction (omitted for R2). Extended metrics in Table S10.

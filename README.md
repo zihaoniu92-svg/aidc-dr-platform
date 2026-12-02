@@ -50,7 +50,7 @@ plot_run(out.log)
 | `StartDate` | simulation origin `yyyy-mm-dd` (t = 0 at 00:00 JST); must equal the origin of the events file | `2022-06-06` |
 | `StopTime` | simulation length (s) | 600 |
 | `WeatherFile` | minute weather CSV covering the run | `data/weather/tokyo_2022-06-01_2022-07-10.csv` |
-| `JobsFile`, `ActivityFile` | job table and GPU activity profile | `data/jobs/p2_dr/...` |
+| `JobsFile`, `ActivityFile` | job table and GPU activity profile | `data/jobs/example/...` |
 | `WarmupDays` | scheduler warm-up before t = 0 | 1 |
 | `EventsFile` | DR events (`''` = no events) | `data/events/smoke_2022-06-08.json` |
 | `Strategy` | `R0` no response, `R1` IT power budget, `R2` R1 + cooling set-point relaxation, `R3` R2 + post-event backlog release | `R1` |
@@ -126,9 +126,10 @@ section 10 lists where the main ones are.
 
 ## Paper figures and tables
 
-`paper/figures/` holds the figures of the paper (PDF and 600 dpi PNG; `figures.json` maps file names to figure
-numbers), `paper/figure_data/` the plotted values, and `paper/tables/` the tables (Markdown). They correspond to
-the submitted manuscript and will be updated with the published version.
+`paper/figures/` holds the data figures of the paper (PDF and 600 dpi PNG; `figures.json` maps file names to
+figure numbers), `paper/figure_data/` the plotted values, and `paper/tables/` the tables (Markdown); see
+[paper/README.md](paper/README.md). They correspond to the manuscript as submitted, which cites version 1.0.1 of
+this repository, and will be updated with the published version.
 
 ## Data
 
@@ -139,8 +140,12 @@ are in [data/README.md](data/README.md).
 
 ## Citation
 
-If you use this model, please cite the paper (reference to be added on publication) and this repository
-(see `CITATION.cff`).
+If you use this model, please cite the paper (reference to be added on publication) and this repository:
+
+> Z. Niu, AI data-centre demand-response platform: A job-to-cooling-tower Simulink/Simscape model, version 1.0.1
+> [software], https://github.com/zihaoniu92-svg/aidc-dr-platform (2026).
+
+The metadata are in `CITATION.cff`; changes between versions are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 

@@ -3,49 +3,49 @@
   "file": "fig_baseline",
   "width_mm": 190.0,
   "height_mm": 80.0,
-  "paper_number": "Fig. 7",
+  "paper_number": "Fig. 9",
   "section": "4.3.4"
  },
  "fig_compute_vs_cooling": {
   "file": "fig_compute_vs_cooling",
   "width_mm": 190.0,
   "height_mm": 82.0,
-  "paper_number": "Fig. 6",
+  "paper_number": "Fig. 8",
   "section": "4.3.3"
  },
  "fig_event_days": {
   "file": "fig_event_days",
   "width_mm": 190.0,
   "height_mm": 110.0,
-  "paper_number": "Fig. 4",
+  "paper_number": "Fig. 6",
   "section": "4.3.1"
  },
  "fig_headroom_limit": {
   "file": "fig_headroom_limit",
   "width_mm": 190.0,
   "height_mm": 80.0,
-  "paper_number": "Fig. 5",
+  "paper_number": "Fig. 7",
   "section": "4.3.2"
  },
  "fig_it_validation": {
   "file": "fig_it_validation",
   "width_mm": 190.0,
   "height_mm": 62.0,
-  "paper_number": "Fig. 2",
+  "paper_number": "Fig. 4",
   "section": "4.1"
  },
  "fig_service_rebound": {
   "file": "fig_service_rebound",
   "width_mm": 190.0,
   "height_mm": 76.0,
-  "paper_number": "Fig. 8",
+  "paper_number": "Fig. 10",
   "section": "4.3.5"
  },
  "fig_typical_year": {
   "file": "fig_typical_year",
   "width_mm": 190.0,
   "height_mm": 118.0,
-  "paper_number": "Fig. 3",
+  "paper_number": "Fig. 5",
   "section": "4.2"
  },
  "figS_chiller_margin": {

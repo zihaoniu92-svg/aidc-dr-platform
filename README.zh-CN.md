@@ -40,7 +40,7 @@ plot_run(out.log)
 | `StartDate` | 仿真起点 `yyyy-mm-dd`，t = 0 对应日本标准时间 00:00；必须与事件文件的起点相同 | `2022-06-06` |
 | `StopTime` | 仿真时长（s） | 600 |
 | `WeatherFile` | 覆盖整个仿真时段的分钟气象 CSV | `data/weather/tokyo_2022-06-01_2022-07-10.csv` |
-| `JobsFile`、`ActivityFile` | 作业表和 GPU 活动系数曲线 | `data/jobs/p2_dr/...` |
+| `JobsFile`、`ActivityFile` | 作业表和 GPU 活动系数曲线 | `data/jobs/example/...` |
 | `WarmupDays` | t = 0 之前调度器的预热天数 | 1 |
 | `EventsFile` | 需求响应事件文件（`''` 表示没有事件） | `data/events/smoke_2022-06-08.json` |
 | `Strategy` | `R0` 不响应；`R1` 限制 IT 功率预算；`R2` 在 R1 的基础上放宽冷却设定值；`R3` 在 R2 的基础上于事件结束后释放积压的作业 | `R1` |
@@ -105,7 +105,7 @@ tests/reference/               冒烟算例的参照记录
 
 ## 论文的图和表
 
-`paper/figures/` 存放论文的图（PDF 和 600 dpi 的 PNG；`figures.json` 给出文件名与图号的对应），`paper/figure_data/` 存放绘图所用的数值，`paper/tables/` 存放论文的表（Markdown 格式）。它们对应投稿的稿件，论文正式发表后会更新为发表的版本。
+`paper/figures/` 存放论文的数据图（PDF 和 600 dpi 的 PNG；`figures.json` 给出文件名与图号的对应），`paper/figure_data/` 存放绘图所用的数值，`paper/tables/` 存放论文的表（Markdown 格式），说明见 [paper/README.md](paper/README.md)（英文）。它们对应投稿的稿件，稿件引用的是本仓库的 1.0.1 版；论文正式发表后会更新为发表的版本。
 
 ## 数据
 
@@ -113,7 +113,12 @@ tests/reference/               冒烟算例的参照记录
 
 ## 引用
 
-如果使用本模型，请引用论文（发表后补充文献信息）和本仓库（见 `CITATION.cff`）。
+如果使用本模型，请引用论文（发表后补充文献信息）和本仓库：
+
+> Z. Niu, AI data-centre demand-response platform: A job-to-cooling-tower Simulink/Simscape model, version 1.0.1
+> [software], https://github.com/zihaoniu92-svg/aidc-dr-platform (2026).
+
+引用信息见 `CITATION.cff`，各版本的改动见 [CHANGELOG.md](CHANGELOG.md)（英文）。
 
 ## 许可
 

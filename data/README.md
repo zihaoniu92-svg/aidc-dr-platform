@@ -6,8 +6,8 @@ and in the model's block parameters are resolved against the repository root.
 | File | Content | Source and licence |
 |---|---|---|
 | `it_hardware.json` | IT fleet and server parameters read by the scheduler (`ITCluster`, parameter `protoFile`) | This work; CC BY 4.0 |
-| `jobs/p2_dr/jobs.csv.gz` | Example job table, 393,955 jobs over 32 days plus a 1-day warm-up (unpacked by `setup_platform.m`) | Derived from the AcmeTrace Seren GPU cluster trace (Hu et al., NSDI 2024), CC BY 4.0 |
-| `jobs/p2_dr/activity_profile.csv` | GPU activity multiplier per 60 s step for the example job table | Derived from the AcmeTrace telemetry, CC BY 4.0 |
+| `jobs/example/jobs.csv.gz` | Example job table, 393,955 jobs over 32 days plus a 1-day warm-up (unpacked by `setup_platform.m`) | Derived from the AcmeTrace Seren GPU cluster trace (Hu et al., NSDI 2024), CC BY 4.0 |
+| `jobs/example/activity_profile.csv` | GPU activity multiplier per 60 s step for the example job table | Derived from the AcmeTrace telemetry, CC BY 4.0 |
 | `events/*.json` | Demand-response events: a smoke event and the Tokyo events of June 2022 and January–February 2018 | This work, from public grid records (METI, OCCTO); CC BY 4.0 |
 | `holidays/syukujitsu.csv` | Japanese national holidays (Shift_JIS), used by the settlement baseline | Cabinet Office, Government of Japan; Government of Japan standard terms of use (compatible with CC BY 4.0) |
 | `weather/tokyo_2022-06-01_2022-07-10.csv` | Minute weather of Tokyo for the 2022 events | Derived from NOAA Integrated Surface Database, station 47662 (Tokyo); see the note below |

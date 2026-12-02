@@ -6,7 +6,10 @@ authors:
   - family-names: Niu
     given-names: Zihao
     affiliation: Kyushu University
-version: 1.0.0
+version: 1.0.1
+date-released: 2026-12-03
+repository-code: "https://github.com/zihaoniu92-svg/aidc-dr-platform"
+url: "https://github.com/zihaoniu92-svg/aidc-dr-platform"
 license: MIT
 keywords:
   - data centre

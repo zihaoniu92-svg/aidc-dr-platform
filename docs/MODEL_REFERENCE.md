@@ -147,7 +147,9 @@ ramps), and sends the IT budget = target − non-IT power − margin − energy-
 all-idle IT power. Strategies: R0 no response (records only), R1 IT budget, R2 R1 plus warm-water set point 32 °C
 and chilled-water set point +1 K during the event (with temperature safety limits), R3 R2 plus backlog release
 and node reservation after the event. Without events the budget is 1e9 kW and the set points stay at 14 and
-30 °C.
+30 °C. The paper uses R0, R1 and R2. The class also contains an exploratory strategy `colangelo` that limits
+GPU-board power instead of meter power (described in the header of `src/DRController.m`); it was not used in the
+paper and `run_platform` does not offer it.
 
 ## 8 Chillers
 
